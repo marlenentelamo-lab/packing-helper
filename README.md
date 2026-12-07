@@ -250,14 +250,15 @@ All endpoints below are relative to the backend API base URL.
 
 # Hosting and Deployment
 - Frontend: Vercel
-- Backend: Render
-- Database: Render PostgreSQL
+- Backend: Railway
+- Database: Railway PostgreSQL
 - Image storage: Cloudinary
 
 # Live Demo
 - Frontend: https://packing-helper-pi.vercel.app
-- Backend: https://packing-helper-backend.onrender.com
-- Database: Hosted on Render
+- Backend: "proxy": "https://localhost:3004",
+"https://packing-helper-production.up.railway.app",
+- Database: Hosted on Railway
 
 # Future Feature
 - Forgot-password functionality
